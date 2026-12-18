@@ -41,7 +41,7 @@
   {
     "protocol": "hysteria",
     "name": "sg-https://alvin9999.com",
-    "server": "137.175.82.41",
+    "server": "38.174.184.194",
     "port": 35678,
     "auth": "dongtaiwang.com",
     "sni": "bing.com",

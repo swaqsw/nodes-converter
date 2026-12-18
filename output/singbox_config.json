@@ -63,7 +63,7 @@
     {
       "type": "hysteria",
       "tag": "sg-https://alvin9999.com",
-      "server": "137.175.82.41",
+      "server": "38.174.184.194",
       "server_port": 35678,
       "auth_str": "dongtaiwang.com",
       "tls": {
@@ -108,7 +108,7 @@
       "local_address": [
         "172.16.0.2/32"
       ],
-      "private_key": "yBcmD99zOFGEIVdeqlmWwwDgMHh3YExCK+gaj9k0AWM=",
+      "private_key": "qN017vii5tXmJESoSynKHr3PXc5wPh5JKMy1ugRDkUI=",
       "mtu": 1280,
       "peers": [
         {
